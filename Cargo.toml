@@ -1,9 +1,10 @@
 [package]
 name = "source-config"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 description = "Cargo subcommand for managing source registries"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/qq1u/cargo-source-config"
 
 [[bin]]
 name = "cargo-source-config"
