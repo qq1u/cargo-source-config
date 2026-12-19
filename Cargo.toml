@@ -1,0 +1,13 @@
+[package]
+name = "source-config"
+version = "0.1.0"
+edition = "2024"
+description = "Cargo subcommand for managing source registries"
+license = "MIT OR Apache-2.0"
+
+[[bin]]
+name = "cargo-source-config"
+path = "src/main.rs"
+
+[dependencies]
+toml_edit = "0.25"
